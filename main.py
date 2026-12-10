@@ -6,8 +6,8 @@ from pathlib import Path
 LIMIT = 200
 STORY = (
     "I ran rm -rf in the wrong folder, erasing every recording of my dead "
-    "daughter's voice, and wept with relief when the backup restored, until "
-    "I saw its date: the day before she was born."
+    "daughter's voice, and wept with relief when the backup restored without "
+    "errors, until I saw its date: the day before she was born."
 )
 
 
